@@ -1,2 +1,2 @@
-# khmarynka-tech-practice-
+# khmarynka-tech-practice
 Застосунок на технологічну практику
